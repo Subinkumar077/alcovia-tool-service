@@ -1,0 +1,19 @@
+# Maven build output
+/target/
+
+# IntelliJ IDEA
+/.idea/
+*.iml
+
+# Runtime action logs
+/actions_log.jsonl
+/actions-*.tmp
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db

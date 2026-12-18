@@ -1,0 +1,9 @@
+server:
+  port: ${PORT:8080}
+  address: ${BIND_ADDRESS:127.0.0.1}
+  error:
+    include-message: never
+    include-stacktrace: never
+app:
+  data-dir: ${DATA_DIR:data}
+  action-log: ${ACTION_LOG:actions_log.jsonl}
